@@ -7,10 +7,10 @@ export const SITE = {
   name: 'Divine Melodies by Mayank',
   hindiLine: 'भजन, कीर्तन और भक्ति के सुर',
   // Carried over from the old website. Check these before going live.
-  bookingContact: 'Mayank Gupta Ji',
-  phoneDisplay: '73007 50138',
-  phoneE164: '917300750138',
-  email: 'meet2mayank1995@gmail.com',
+  bookingContact: 'Sumit Ji',
+  phoneDisplay: '99876 54367',
+  phoneE164: '919987654367',
+  email: 'Sumit123@gmail.com',
   hours: '7 am to 10 pm, every day',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
 } as const;

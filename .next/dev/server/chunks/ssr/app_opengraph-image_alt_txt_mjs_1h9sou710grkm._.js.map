@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/anish/Desktop/alfa-work/divine-melodies/app/opengraph-image.alt.txt.mjs%20(text%20content)"],"sourcesContent":["export default \"Divine Melodies by Mayank\\n\";"],"names":[],"mappings":";;;;uCAAe"}}]
+}

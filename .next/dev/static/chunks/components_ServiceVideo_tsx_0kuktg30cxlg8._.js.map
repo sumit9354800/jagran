@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/anish/Downloads/divine-melodies/components/ServiceVideo.tsx"],"sourcesContent":["'use client';\n\nimport type { Media } from '@/lib/site';\n\nexport function ServiceVideo({ video }: { video: Media }) {\n  return (\n    <figure className=\"service-video\">\n      <video src={video.video} poster={video.image} controls playsInline preload=\"none\" aria-label={video.title} />\n      <figcaption>{video.title}</figcaption>\n    </figure>\n  );\n}\n"],"names":["ServiceVideo","video","className","src","poster","image","controls","playsInline","preload","title"],"mappings":";;;;;AAAA;;AAIO,SAASA,aAAa,EAAEC,KAAK,EAAoB;IACtD,qBACE,6LAAC;QAAOC,WAAU;;0BAChB,6LAAC;gBAAMC,KAAKF,MAAMA,KAAK;gBAAEG,QAAQH,MAAMI,KAAK;gBAAEC,QAAQ;gBAACC,WAAW;gBAACC,SAAQ;gBAAO,cAAYP,MAAMQ,KAAK;;;;;;0BACzG,6LAAC;0BAAYR,MAAMQ,KAAK;;;;;;;;;;;;AAG9B;KAPgBT"}}]
+}
