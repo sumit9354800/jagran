@@ -237,9 +237,9 @@ const SITE = {
     hindiLine: 'भजन, कीर्तन और भक्ति के सुर',
     // Carried over from the old website. Check these before going live.
     bookingContact: 'Sumit Ji',
-    phoneDisplay: '99876 54367',
-    phoneE164: '919987654367',
-    email: 'Sumit123@gmail.com',
+    phoneDisplay: '73007 50138',
+    phoneE164: '917300750138',
+    email: 'meet2mayank1995@gmail.com',
     hours: '7 am to 10 pm, every day',
     url: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
 };
